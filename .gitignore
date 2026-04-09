@@ -1,0 +1,15 @@
+# Variables de entorno (¡CRÍTICO!)
+.env
+
+# Base de datos (No subir datos históricos locales)
+*.db
+*.sqlite3
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.pyc
